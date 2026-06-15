@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="home_category_count">
+        <item quantity="one">%d category active</item>
+        <item quantity="other">%d categories active</item>
+    </plurals>
+</resources>

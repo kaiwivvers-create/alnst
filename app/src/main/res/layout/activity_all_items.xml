@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bg_stage_gradient">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:gravity="center_vertical">
+
+        <Button
+            android:id="@+id/backButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="← Back"
+            android:background="@drawable/bg_stage_button"
+            android:textColor="@color/stage_black"
+            android:minWidth="88dp"
+            android:minHeight="36dp" />
+
+        <TextView
+            android:id="@+id/allItemsTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="All Items"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/stage_soft_white"
+            android:layout_marginStart="16dp" />
+
+    </LinearLayout>
+
+    <EditText
+        android:id="@+id/allItemsSearchInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Search items..."
+        android:background="@drawable/bg_stage_input"
+        android:textColor="@color/stage_soft_white"
+        android:textColorHint="@color/stage_hint"
+        android:padding="16dp"
+        android:layout_margin="16dp" />
+
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="8dp">
+
+        <LinearLayout
+            android:id="@+id/allItemsFilterContainer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal" />
+
+    </HorizontalScrollView>
+
+    <TextView
+        android:id="@+id/allItemsCount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0 items"
+        android:textSize="14sp"
+        android:textColor="@color/stage_glow_blue"
+        android:layout_marginStart="16dp"
+        android:layout_marginBottom="8dp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <GridLayout
+            android:id="@+id/allItemsGrid"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:padding="16dp" />
+
+    </ScrollView>
+
+    <TextView
+        android:id="@+id/allItemsEmptyState"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:text="No items found"
+        android:textSize="18sp"
+        android:textColor="@color/stage_hint"
+        android:gravity="center"
+        android:visibility="gone" />
+
+</LinearLayout>

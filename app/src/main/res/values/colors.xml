@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="stage_black">#050507</color>
+    <color name="stage_bottom">#11111A</color>
+    <color name="stage_panel">#E614141C</color>
+    <color name="stage_panel_border">#33FFFFFF</color>
+    <color name="stage_input">#0AFFFFFF</color>
+    <color name="stage_input_border">#29FFFFFF</color>
+    <color name="stage_button_border">#38FFFFFF</color>
+    <color name="stage_soft_white">#F7F4F2</color>
+    <color name="stage_hint">#99F7F4F2</color>
+    <color name="stage_muted_text">#B3F7F4F2</color>
+    <color name="stage_glow_pink">#FF4FA3</color>
+    <color name="stage_glow_blue">#7CE6FF</color>
+    <color name="stage_glow_pink_soft">#59FF4FA3</color>
+    <color name="stage_glow_blue_soft">#4D7CE6FF</color>
+</resources>
